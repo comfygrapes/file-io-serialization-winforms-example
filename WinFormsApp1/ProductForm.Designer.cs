@@ -150,8 +150,8 @@
             Controls.Add(addProductBtn);
             Name = "ProductForm";
             Text = "Manage Product";
-            FormClosing += Form1_FormClosing;
-            Load += Form1_Load;
+            FormClosing += ProductForm_FormClosing;
+            Load += ProductForm_Load;
             ((System.ComponentModel.ISupportInitialize)priceField).EndInit();
             ((System.ComponentModel.ISupportInitialize)productsDataGridView).EndInit();
             ResumeLayout(false);

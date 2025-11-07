@@ -14,7 +14,7 @@ namespace WinFormsApp1
         private BindingList<string> _sizes;
         private BindingList<Product> _products;
 
-        private async void Form1_Load(object sender, EventArgs e)
+        private async void ProductForm_Load(object sender, EventArgs e)
         {
             if (File.Exists("C:\\Users\\DMC-LAB3\\Desktop\\WinFormsApp1\\WinFormsApp1\\test.json"))
             {
@@ -65,7 +65,7 @@ namespace WinFormsApp1
             _products.Add(product);
         }
 
-        private void Form1_FormClosing(object sender, FormClosingEventArgs e)
+        private void ProductForm_FormClosing(object sender, FormClosingEventArgs e)
         {
             var jsonString = JsonSerializer.Serialize(_products, new JsonSerializerOptions { WriteIndented = true });
             var filePath = "C:\\Users\\DMC-LAB3\\Desktop\\WinFormsApp1\\WinFormsApp1\\test.json";
